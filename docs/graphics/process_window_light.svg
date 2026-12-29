@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250" role="img" aria-label="The experimental window: milling, pressing, drying and firing, all held constant">
+  <defs>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8A2BE2"/>
+      <stop offset="1" stop-color="#FE428E"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .card { fill:#F6F8FA; stroke:#D0D7DE; stroke-width:1.4; }
+    .stage { font-family:'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif;
+             font-size:13px; font-weight:800; fill:#1F232E; }
+    .param { font-family:'Segoe UI',-apple-system,Arial,sans-serif;
+             font-size:11px; font-weight:700; fill:#6D28D9; }
+    .lockchip { fill:#FFFFFF; stroke:#D0D7DE; stroke-width:1.2; }
+    .locks { font-family:'Segoe UI',-apple-system,Arial,sans-serif;
+             font-size:11.5px; font-weight:700; fill:#1F232E; }
+    .glyph { stroke:#8A2BE2; stroke-width:2; fill:none; stroke-linecap:round; stroke-linejoin:round; }
+  </style>
+
+  <!-- lock chip -->
+  <rect class="lockchip" x="268" y="8" width="464" height="30" rx="15"/>
+  <g transform="translate(292,23)">
+    <rect x="-6" y="-4" width="12" height="9" rx="2" fill="none" stroke="#16A34A" stroke-width="1.7"/>
+    <path d="M-3 -4 v-2.5 a3 3 0 0 1 6 0 V -4" fill="none" stroke="#16A34A" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <text class="locks" x="310" y="27">held constant — composition is the only variable</text>
+
+  <!-- ══ Stage 1 · wet milling ══ -->
+  <g transform="translate(25,58)">
+    <rect class="card" width="205" height="180" rx="14"/>
+    <text class="stage" x="18" y="26">Wet milling</text>
+    <text class="param" x="18" y="44">30 min</text>
+    <!-- rotating mill blades -->
+    <g transform="translate(102,105)">
+      <circle r="34" fill="none" stroke="#D0D7DE" stroke-width="2"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="3.2s" repeatCount="indefinite"/>
+        <path d="M0 0 L26 -8" class="glyph"/>
+        <path d="M0 0 L26 8" class="glyph" transform="rotate(120)"/>
+        <path d="M0 0 L26 -8" class="glyph" transform="rotate(120)"/>
+        <path d="M0 0 L26 8" class="glyph" transform="rotate(240)"/>
+        <path d="M0 0 L26 -8" class="glyph" transform="rotate(240)"/>
+      </g>
+      <circle r="4.5" fill="#8A2BE2"/>
+    </g>
+    <text x="102" y="166" text-anchor="middle" font-family="Arial" font-size="9.5" fill="#57606A">ball charge tumbles</text>
+  </g>
+
+  <!-- ══ Stage 2 · pressing ══ -->
+  <g transform="translate(270,58)">
+    <rect class="card" width="205" height="180" rx="14"/>
+    <text class="stage" x="18" y="26">Pressing</text>
+    <text class="param" x="18" y="44">100 bar</text>
+    <!-- stamping press -->
+    <g transform="translate(102,105)">
+      <rect x="-34" y="-42" width="68" height="12" rx="3" fill="#8A2BE2"/>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0; 0 22; 0 0" dur="2.6s" repeatCount="indefinite" calcMode="spline" keySplines=".4 0 .6 1; .4 0 .6 1"/>
+        <rect x="-16" y="-30" width="32" height="22" rx="3" fill="none" stroke="#8A2BE2" stroke-width="2"/>
+      </g>
+      <rect x="-36" y="24" width="72" height="10" rx="3" fill="none" stroke="#D0D7DE" stroke-width="2"/>
+      <rect x="-30" y="34" width="60" height="8" rx="3" fill="#FE428E" opacity=".25"/>
+    </g>
+    <text x="102" y="166" text-anchor="middle" font-family="Arial" font-size="9.5" fill="#57606A">powder → green tile</text>
+  </g>
+
+  <!-- ══ Stage 3 · drying ══ -->
+  <g transform="translate(515,58)">
+    <rect class="card" width="205" height="180" rx="14"/>
+    <text class="stage" x="18" y="26">Drying</text>
+    <text class="param" x="18" y="44">160–200 °C</text>
+    <!-- rising heat waves -->
+    <g transform="translate(102,105)">
+      <path d="M-30 18 Q-24 8 -18 18 Q-12 28 -6 18" fill="none" stroke="#DB2777" stroke-width="2" opacity=".85">
+        <animate attributeName="opacity" values=".2;1;.2" dur="2.2s" repeatCount="indefinite"/>
+      </path>
+      <path d="M-14 18 Q-8 4 -2 18 Q4 32 10 18" fill="none" stroke="#DB2777" stroke-width="2">
+        <animate attributeName="opacity" values=".2;1;.2" dur="2.2s" begin="-0.7s" repeatCount="indefinite"/>
+      </path>
+      <path d="M4 18 Q10 8 16 18 Q22 28 28 18" fill="none" stroke="#DB2777" stroke-width="2">
+        <animate attributeName="opacity" values=".2;1;.2" dur="2.2s" begin="-1.4s" repeatCount="indefinite"/>
+      </path>
+      <rect x="-36" y="24" width="72" height="9" rx="3" fill="none" stroke="#D0D7DE" stroke-width="2"/>
+    </g>
+    <text x="102" y="166" text-anchor="middle" font-family="Arial" font-size="9.5" fill="#57606A">moisture driven off</text>
+  </g>
+
+  <!-- ══ Stage 4 · firing ══ -->
+  <g transform="translate(760,58)">
+    <rect class="card" width="215" height="180" rx="14"/>
+    <text class="stage" x="18" y="26">Firing</text>
+    <text class="param" x="18" y="44">1210 °C · 90 min</text>
+    <!-- kiln with flickering flame -->
+    <g transform="translate(107,100)">
+      <path d="M-38 28 L-38 -6 L-26 -18 L26 -18 L38 -6 L38 28 Z" fill="none" stroke="#8A2BE2" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M0 -10 C10 -1 15 4 15 12 C15 21 8 26 0 26 C-8 26 -15 21 -15 12 C-15 4 -10 -1 0 -10 Z" fill="url(#acc)">
+        <animateTransform attributeName="transform" type="scale" values="1 1;1 .93;1 1.04;1 1" dur="1.9s" repeatCount="indefinite"/>
+      </path>
+      <path d="M0 2 C5 7 8 10 8 15 C8 20 4 23 0 23 C-4 23 -8 20 -8 15 C-8 10 -5 7 0 2 Z" fill="#FFFFFF" opacity=".8">
+        <animateTransform attributeName="transform" type="scale" values="1 1;1 .9;1 1.05;1 1" dur="1.5s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <text x="107" y="166" text-anchor="middle" font-family="Arial" font-size="9.5" fill="#57606A">roller kiln · sintering</text>
+  </g>
+
+  <!-- marching connectors -->
+  <g stroke="#FE428E" stroke-width="2.2" fill="none" stroke-dasharray="7 6" stroke-linecap="round">
+    <path d="M232 148 H262">
+      <animate attributeName="stroke-dashoffset" from="0" to="-26" dur="1.1s" repeatCount="indefinite"/>
+    </path>
+    <path d="M477 148 H507">
+      <animate attributeName="stroke-dashoffset" from="0" to="-26" dur="1.1s" begin="-0.35s" repeatCount="indefinite"/>
+    </path>
+    <path d="M722 148 H752">
+      <animate attributeName="stroke-dashoffset" from="0" to="-26" dur="1.1s" begin="-0.7s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>

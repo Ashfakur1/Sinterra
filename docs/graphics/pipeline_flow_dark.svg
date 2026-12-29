@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-label="Sinterra pipeline animation">
+  <defs>
+    <linearGradient id="railg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8A2BE2"/>
+      <stop offset=".5" stop-color="#FE428E"/>
+      <stop offset="1" stop-color="#FF6B9D"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8A2BE2"/>
+      <stop offset="1" stop-color="#FE428E"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .card { fill:#161B27; stroke:#30363D; stroke-width:1.4; }
+    .title { font-family:'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif;
+              font-size:14.5px; font-weight:700; fill:#F0F6FC; }
+    .sub   { font-family:'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif;
+              font-size:11px; font-weight:400; fill:#8B949E; }
+    .cap   { font-family:'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif;
+              font-size:13.5px; font-weight:600; letter-spacing:3px; fill:#8B949E; }
+    .glyph { stroke:#8A2BE2; stroke-width:2.1; fill:none; stroke-linecap:round; stroke-linejoin:round; }
+    .iconbg { fill:url(#acc); fill-opacity:.14; stroke:url(#acc); stroke-opacity:.45; stroke-width:1.2; }
+    .chev  { stroke:#FE428E; stroke-width:2.4; fill:none; stroke-linecap:round; stroke-linejoin:round; }
+  </style>
+
+  <text class="cap" x="500" y="18" text-anchor="middle">THE PIPELINE, END TO END</text>
+
+  <!-- invisible rail: dots travel the full S-path, cards cover the rest -->
+  <path id="rail" d="M165 73 H835 V228 H165" fill="none" stroke="url(#railg)"
+        stroke-opacity=".55" stroke-width="4" stroke-dasharray="10 8">
+    <animate attributeName="stroke-dashoffset" from="0" to="-108" dur="2.5s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- travelling particles -->
+  <circle r="5.5" fill="#FE428E">
+    <animateMotion dur="7s" repeatCount="indefinite" rotate="auto">
+      <mpath href="#rail"/>
+    </animateMotion>
+  </circle>
+  <circle r="3.2" fill="#8A2BE2">
+    <animateMotion dur="7s" begin="-0.22s" repeatCount="indefinite">
+      <mpath href="#rail"/>
+    </animateMotion>
+  </circle>
+  <circle r="2.6" fill="#58E6D9">
+    <animateMotion dur="7s" begin="-0.4s" repeatCount="indefinite">
+      <mpath href="#rail"/>
+    </animateMotion>
+  </circle>
+  <circle r="2.4" fill="#A78BFA">
+    <animateMotion dur="7s" begin="-3.5s" repeatCount="indefinite">
+      <mpath href="#rail"/>
+    </animateMotion>
+  </circle>
+
+  <!-- direction chevrons on the visible gaps -->
+  <path class="chev" transform="translate(332,73)" d="M-4 -5 L4 0 L-4 5"/>
+  <path class="chev" transform="translate(667,73)" d="M-4 -5 L4 0 L-4 5"/>
+  <path class="chev" transform="translate(835,150) rotate(90)" d="M-4 -5 L4 0 L-4 5"/>
+  <path class="chev" transform="translate(667,228) rotate(180)" d="M-4 -5 L4 0 L-4 5"/>
+  <path class="chev" transform="translate(332,228) rotate(180)" d="M-4 -5 L4 0 L-4 5"/>
+
+  <!-- ══ Node 1 · 48 lab batches ══ -->
+  <g transform="translate(25,30)">
+    <rect class="card" width="280" height="86" rx="14"/>
+    <rect class="iconbg" x="14" y="16" width="34" height="34" rx="8">
+      <animate attributeName="fill-opacity" values=".14;.38;.14" dur="6s" begin="0s" repeatCount="indefinite"/>
+    </rect>
+    <g class="glyph" transform="translate(31,33)">
+      <path d="M-3 -11 L-3 -4 L-9.5 6.5 Q-11 11 -6 11 L6 11 Q11 11 9.5 6.5 L3 -4 L3 -11"/>
+      <path d="M-5 -11 H5"/>
+      <path d="M-6.5 6 H6.5"/>
+    </g>
+    <text class="title" x="58" y="37">48 lab batches</text>
+    <text class="sub" x="58" y="58">wet mill · press · dry · fire</text>
+  </g>
+
+  <!-- ══ Node 2 · surrogate ══ -->
+  <g transform="translate(360,30)">
+    <rect class="card" width="280" height="86" rx="14"/>
+    <rect class="iconbg" x="14" y="16" width="34" height="34" rx="8">
+      <animate attributeName="fill-opacity" values=".14;.38;.14" dur="6s" begin="1s" repeatCount="indefinite"/>
+    </rect>
+    <g class="glyph" transform="translate(31,33)">
+      <path d="M-11 0 Q-5.5 -10 0 0 T 11 0">
+        <animate attributeName="d" values="M-11 0 Q-5.5 -10 0 0 T 11 0; M-11 0 Q-5.5 10 0 0 T 11 0; M-11 0 Q-5.5 -10 0 0 T 11 0" dur="3s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <text class="title" x="58" y="37">Sign-constrained surrogate</text>
+    <text class="sub" x="58" y="58">physics-informed expansion</text>
+  </g>
+
+  <!-- ══ Node 3 · synthetic ══ -->
+  <g transform="translate(695,30)">
+    <rect class="card" width="280" height="86" rx="14"/>
+    <rect class="iconbg" x="14" y="16" width="34" height="34" rx="8">
+      <animate attributeName="fill-opacity" values=".14;.38;.14" dur="6s" begin="2s" repeatCount="indefinite"/>
+    </rect>
+    <g class="glyph" transform="translate(31,33)">
+      <circle cx="-6" cy="-6" r="1.7"/>
+      <circle cx="0" cy="-6" r="1.7"/>
+      <circle cx="6" cy="-6" r="1.7">
+        <animate attributeName="opacity" values="1;.2;1" dur="1.7s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="-6" cy="0" r="1.7">
+        <animate attributeName="opacity" values=".2;1;.2" dur="2.3s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="0" cy="0" r="1.7"/>
+      <circle cx="6" cy="0" r="1.7"/>
+      <circle cx="-6" cy="6" r="1.7"/>
+      <circle cx="0" cy="6" r="1.7">
+        <animate attributeName="opacity" values="1;.2;1" dur="2.9s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="6" cy="6" r="1.7"/>
+    </g>
+    <text class="title" x="58" y="37">+200 synthetic compositions</text>
+    <text class="sub" x="58" y="58">augmented training set</text>
+  </g>
+
+  <!-- ══ Node 4 · RF forward model ══ -->
+  <g transform="translate(695,185)">
+    <rect class="card" width="280" height="86" rx="14"/>
+    <rect class="iconbg" x="14" y="16" width="34" height="34" rx="8">
+      <animate attributeName="fill-opacity" values=".14;.38;.14" dur="6s" begin="3s" repeatCount="indefinite"/>
+    </rect>
+    <g class="glyph" transform="translate(31,33)">
+      <path d="M0 -7 L-7 3 M0 -7 L7 3 M-7 3 L-10.5 11 M-7 3 L-3.5 11 M7 3 L3.5 11 M7 3 L10.5 11"/>
+      <circle cx="0" cy="-7" r="2.4" fill="#8A2BE2" stroke="none"/>
+      <circle cx="-7" cy="3" r="2.4" fill="#FE428E" stroke="none"/>
+      <circle cx="7" cy="3" r="2.4" fill="#FE428E" stroke="none"/>
+    </g>
+    <text class="title" x="58" y="37">Random Forest forward model</text>
+    <text class="sub" x="58" y="58">leakage-free nested LOO-CV</text>
+  </g>
+
+  <!-- ══ Node 5 · 3 strategies ══ -->
+  <g transform="translate(360,185)">
+    <rect class="card" width="280" height="86" rx="14"/>
+    <rect class="iconbg" x="14" y="16" width="34" height="34" rx="8">
+      <animate attributeName="fill-opacity" values=".14;.38;.14" dur="6s" begin="4s" repeatCount="indefinite"/>
+    </rect>
+    <g class="glyph" transform="translate(31,33)">
+      <circle r="10"/>
+      <circle r="6"/>
+      <circle r="2.2" fill="#FE428E" stroke="none">
+        <animate attributeName="r" values="2.2;3;2.2" dur="2s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <text class="title" x="58" y="37">3 inverse strategies</text>
+    <text class="sub" x="58" y="58">NN · cost+CO₂ · TPE</text>
+  </g>
+
+  <!-- ══ Node 6 · 18 recipes ══ -->
+  <g transform="translate(25,185)">
+    <rect class="card" width="280" height="86" rx="14"/>
+    <rect class="iconbg" x="14" y="16" width="34" height="34" rx="8">
+      <animate attributeName="fill-opacity" values=".14;.38;.14" dur="6s" begin="5s" repeatCount="indefinite"/>
+    </rect>
+    <g class="glyph" transform="translate(31,33)">
+      <circle r="10.5"/>
+      <path d="M-5 0 L-1 4.5 L6 -4.5"/>
+    </g>
+    <text class="title" x="58" y="37">18 recipes fired &amp; tested</text>
+    <text class="sub" x="58" y="58">6 targets × 3 strategies</text>
+  </g>
+</svg>

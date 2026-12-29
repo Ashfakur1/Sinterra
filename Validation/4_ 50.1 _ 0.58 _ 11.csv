@@ -1,0 +1,4 @@
+﻿,AG98,AG22,AG23,Soda F.,Potash F.,Crushing,ETP Clay,Na-Sil.,Firing MOR (MPa),Water Absorption (%),Fired Shrinkage (%),Cost (Tk/kg),CO2 (kg/kg),Feasible
+Non-Optimised (NN),15.4714,3.801,13.5392,38.5447,20.8101,3.4638,2.9264,1.4434,51.073,0.64646,10.85,7.4059,0.10237,true
+Cost + CO2 Optimised (NN),15.2246,3.1526,14.9619,37.923,21.2417,3.1229,2.9799,1.3934,54.788,0.56667,10.632,7.3944,0.10076,true
+Bayesian Optimisation,18.415,3.8443,14.2574,38.6351,18.0453,3.1552,2.4364,1.2114,63.347,0.69819,11,7.4458,0.10241,true

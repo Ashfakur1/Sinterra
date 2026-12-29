@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-label="Limitations: five caution cards">
+  <defs>
+    <linearGradient id="amb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBBF24"/>
+      <stop offset="1" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="stripe" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FBBF24" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#FBBF24"/>
+      <stop offset="1" stop-color="#D97706" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .card { fill:#FFFFFF; stroke:#E3E8EF; stroke-width:1.5; }
+    .ttl  { font-family:'Segoe UI',-apple-system,Arial,sans-serif;
+            font-size:13px; font-weight:800; fill:#1F232E; letter-spacing:.2; }
+    .d1, .d2 { font-family:'Segoe UI',-apple-system,Arial,sans-serif;
+            font-size:10.5px; fill:#57606A; }
+    .ic   { stroke:#FFFFFF; stroke-width:2.1; fill:none; stroke-linecap:round; stroke-linejoin:round; }
+    .hdr  { font-family:'Segoe UI',-apple-system,Arial,sans-serif;
+            font-size:11px; font-weight:800; letter-spacing:3px; fill:#B45309; }
+  </style>
+
+  <text class="hdr" x="500" y="16" text-anchor="middle">READ BEFORE SCALE-UP</text>
+
+  <!-- ══ card template: x = 25 + i*195, box y=54 h=175, icon straddles top edge ══ -->
+
+  <!-- 1 · lab-scale -->
+  <g transform="translate(25,0)">
+    <rect class="card" y="54" width="170" height="175" rx="16"/>
+    <circle cx="85" cy="54" r="30" fill="#FEF3C7" opacity=".55">
+      <animate attributeName="r" values="30;38;30" dur="3.4s" begin="0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".55;.15;.55" dur="3.4s" begin="0s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="85" cy="54" r="25" fill="url(#amb)" stroke="#FFFFFF" stroke-width="2.5"/>
+    <g class="ic" transform="translate(85,54)">
+      <path d="M-7 5 Q-3.5 -8 0 -1.5 Q3.5 -10 7 5 Z"/>
+      <line x1="-9" y1="9" x2="9" y2="9"/>
+      <line x1="-6" y1="12" x2="6" y2="12"/>
+    </g>
+    <text class="ttl" x="85" y="118" text-anchor="middle">Lab-scale proof</text>
+    <text class="d1" x="85" y="142" text-anchor="middle">one controlled window —</text>
+    <text class="d2" x="85" y="158" text-anchor="middle">new line ⇒ recalibrate</text>
+    <rect x="35" y="180" width="100" height="3" rx="1.5" fill="url(#stripe)">
+      <animate attributeName="opacity" values=".4;1;.4" dur="3.4s" begin="0s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- 2 · WA relative -->
+  <g transform="translate(220,0)">
+    <rect class="card" y="54" width="170" height="175" rx="16"/>
+    <circle cx="85" cy="54" r="30" fill="#FEF3C7" opacity=".55">
+      <animate attributeName="r" values="30;38;30" dur="3.4s" begin="-0.7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".55;.15;.55" dur="3.4s" begin="-0.7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="85" cy="54" r="25" fill="url(#amb)" stroke="#FFFFFF" stroke-width="2.5"/>
+    <g class="ic" transform="translate(85,54)">
+      <path d="M0 -11 C-6 -3 -9 1 -9 6 C-9 11 -5 13.5 0 13.5 C5 13.5 9 11 9 6 C9 1 6 -3 0 -11 Z"/>
+      <path d="M-3.5 6 Q0 3 3.5 6" stroke="#D97706"/>
+    </g>
+    <text class="ttl" x="85" y="118" text-anchor="middle">WA is relative</text>
+    <text class="d1" x="85" y="142" text-anchor="middle">0.25–1.23% vs &lt;0.05%</text>
+    <text class="d2" x="85" y="158" text-anchor="middle">industry — still ranks recipes</text>
+    <rect x="35" y="180" width="100" height="3" rx="1.5" fill="url(#stripe)">
+      <animate attributeName="opacity" values=".4;1;.4" dur="3.4s" begin="-0.7s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- 3 · data limit -->
+  <g transform="translate(415,0)">
+    <rect class="card" y="54" width="170" height="175" rx="16"/>
+    <circle cx="85" cy="54" r="30" fill="#FEF3C7" opacity=".55">
+      <animate attributeName="r" values="30;38;30" dur="3.4s" begin="-1.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".55;.15;.55" dur="3.4s" begin="-1.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="85" cy="54" r="25" fill="url(#amb)" stroke="#FFFFFF" stroke-width="2.5"/>
+    <g class="ic" transform="translate(85,54)">
+      <ellipse cx="0" cy="-6.5" rx="8.5" ry="3.2"/>
+      <path d="M-8.5 -6.5 V 6.5 C-8.5 10 8.5 10 8.5 6.5 V -6.5"/>
+      <path d="M-8.5 0 C-8.5 3.5 8.5 3.5 8.5 0"/>
+    </g>
+    <text class="ttl" x="85" y="118" text-anchor="middle">Data is the limit</text>
+    <text class="d1" x="85" y="142" text-anchor="middle">48 batches + 200 synthetic</text>
+    <text class="d2" x="85" y="158" text-anchor="middle">plant data ⇒ the route</text>
+    <rect x="35" y="180" width="100" height="3" rx="1.5" fill="url(#stripe)">
+      <animate attributeName="opacity" values=".4;1;.4" dur="3.4s" begin="-1.4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- 4 · CO2 proxies -->
+  <g transform="translate(610,0)">
+    <rect class="card" y="54" width="170" height="175" rx="16"/>
+    <circle cx="85" cy="54" r="30" fill="#FEF3C7" opacity=".55">
+      <animate attributeName="r" values="30;38;30" dur="3.4s" begin="-2.1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".55;.15;.55" dur="3.4s" begin="-2.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="85" cy="54" r="25" fill="url(#amb)" stroke="#FFFFFF" stroke-width="2.5"/>
+    <g class="ic" transform="translate(85,54)">
+      <path d="M-10 5 C-10 -1 -4 -3.5 0 -6 C2 -9 6 -9 8 -6 C11 -4 11 0 8 2 C5 4 -6 8 -10 5 Z"/>
+      <line x1="0" y1="8" x2="0" y2="12"/>
+    </g>
+    <text class="ttl" x="85" y="118" text-anchor="middle">CO₂ = LCA proxies</text>
+    <text class="d1" x="85" y="142" text-anchor="middle">comparative indicator,</text>
+    <text class="d2" x="85" y="158" text-anchor="middle">not plant-specific</text>
+    <rect x="35" y="180" width="100" height="3" rx="1.5" fill="url(#stripe)">
+      <animate attributeName="opacity" values=".4;1;.4" dur="3.4s" begin="-2.1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- 5 · scalarised -->
+  <g transform="translate(805,0)">
+    <rect class="card" y="54" width="170" height="175" rx="16"/>
+    <circle cx="85" cy="54" r="30" fill="#FEF3C7" opacity=".55">
+      <animate attributeName="r" values="30;38;30" dur="3.4s" begin="-2.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".55;.15;.55" dur="3.4s" begin="-2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="85" cy="54" r="25" fill="url(#amb)" stroke="#FFFFFF" stroke-width="2.5"/>
+    <g class="ic" transform="translate(85,54)">
+      <path d="M-8.5 -9 h17 l-3.5 7.5 h-7 l3.5 7.5 h-7 l3.5 -7.5 h-7 z"/>
+    </g>
+    <text class="ttl" x="85" y="118" text-anchor="middle">Scalarised objective</text>
+    <text class="d1" x="85" y="142" text-anchor="middle">one weighted score —</text>
+    <text class="d2" x="85" y="158" text-anchor="middle">no Pareto front yet</text>
+    <rect x="35" y="180" width="100" height="3" rx="1.5" fill="url(#stripe)">
+      <animate attributeName="opacity" values=".4;1;.4" dur="3.4s" begin="-2.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

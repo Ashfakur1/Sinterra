@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="1000" height="470" role="img" aria-label="Raw materials graphical table with ranges, cost and CO2">
+  <style>
+    .name  { font-family:'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif;
+             font-size:13px; font-weight:800; fill:#1F232E; }
+    .code  { font-family:'Segoe UI',Arial,sans-serif; font-size:10.5px; fill:#57606A; }
+    .role  { font-family:'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif;
+             font-size:10.5px; fill:#57606A; }
+    .val   { font-family:'Segoe UI',Arial,sans-serif; font-size:10.5px; font-weight:700; }
+    .axis  { font-family:'Segoe UI',Arial,sans-serif; font-size:9.5px; fill:#57606A; }
+    .hdr   { font-family:'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif;
+             font-size:10.5px; font-weight:800; letter-spacing:1.6px; fill:#57606A; }
+    .rowbg { fill:#FFFFFF; stroke:#D0D7DE; stroke-width:1; rx:10; }
+  </style>
+
+  <!-- header -->
+  <text class="hdr" x="24" y="20">MATERIAL</text>
+  <text class="hdr" x="212" y="20">ROLE</text>
+  <text class="hdr" x="336" y="20">WT% RANGE</text>
+  <text class="hdr" x="742" y="20">COST</text>
+  <text class="hdr" x="866" y="20">CO₂</text>
+  <line x1="336" y1="28" x2="726" y2="28" stroke="#D0D7DE" stroke-width="1.2"/>
+  <text class="axis" x="336" y="42">0</text>
+  <text class="axis" x="459" y="42" text-anchor="middle">15</text>
+  <text class="axis" x="592" y="42" text-anchor="middle">30</text>
+  <text class="axis" x="722" y="42" text-anchor="end">45</text>
+
+  <!-- ══ row template: y = 58 + i*46 ══ -->
+
+  <!-- AG98 -->
+  <g transform="translate(0,54)">
+    <rect class="rowbg" x="16" width="968" height="40" rx="10"/>
+    <text class="name" x="28" y="17">High Plastic Clay</text>
+    <text class="code" x="28" y="32">AG98</text>
+    <path d="M214 20 c0-5 4-8 8-8 c5 0 8 3 8 8 c0 6 -4 9 -8 12 c-4-3 -8-6 -8-12 z" fill="none" stroke="#8A2BE2" stroke-width="1.6"/>
+    <text class="role" x="244" y="24">plasticity</text>
+    <line x1="336" y1="20" x2="726" y2="20" stroke="#E7EAEF" stroke-width="7" stroke-linecap="round"/>
+    <rect x="470" y="14" width="45" height="12" rx="6" fill="#8A2BE2">
+      <animate attributeName="width" values="0;45" dur="0.8s" fill="freeze" begin="0.1s"/>
+      <animate attributeName="x" values="515;470" dur="0.8s" fill="freeze" begin="0.1s"/>
+    </rect>
+    <text class="code" x="522" y="40">15–20</text>
+    <text class="val" x="742" y="24" fill="#1F232E">6.95 Tk/kg</text>
+    <text class="val" x="866" y="24" fill="#1F232E">0.129</text>
+  </g>
+
+  <!-- AG22 -->
+  <g transform="translate(0,100)">
+    <rect class="rowbg" x="16" width="968" height="40" rx="10"/>
+    <text class="name" x="28" y="17">Low Plastic Clay</text>
+    <text class="code" x="28" y="32">AG22</text>
+    <path d="M214 20 c0-5 4-8 8-8 c5 0 8 3 8 8 c0 6 -4 9 -8 12 c-4-3 -8-6 -8-12 z" fill="none" stroke="#8A2BE2" stroke-width="1.6"/>
+    <text class="role" x="244" y="24">plasticity</text>
+    <line x1="336" y1="20" x2="726" y2="20" stroke="#E7EAEF" stroke-width="7" stroke-linecap="round"/>
+    <rect x="359" y="14" width="14" height="12" rx="6" fill="#8A2BE2">
+      <animate attributeName="width" values="0;14" dur="0.8s" fill="freeze" begin="0.25s"/>
+      <animate attributeName="x" values="373;359" dur="0.8s" fill="freeze" begin="0.25s"/>
+    </rect>
+    <text class="code" x="378" y="40">2.5–4</text>
+    <text class="val" x="742" y="24" fill="#1F232E">8.37 Tk/kg</text>
+    <text class="val" x="866" y="24" fill="#1F232E">0.129</text>
+  </g>
+
+  <!-- AG23 -->
+  <g transform="translate(0,146)">
+    <rect class="rowbg" x="16" width="968" height="40" rx="10"/>
+    <text class="name" x="28" y="17">Semi Plastic Clay</text>
+    <text class="code" x="28" y="32">AG23</text>
+    <path d="M214 20 c0-5 4-8 8-8 c5 0 8 3 8 8 c0 6 -4 9 -8 12 c-4-3 -8-6 -8-12 z" fill="none" stroke="#8A2BE2" stroke-width="1.6"/>
+    <text class="role" x="244" y="24">plasticity</text>
+    <line x1="336" y1="20" x2="726" y2="20" stroke="#E7EAEF" stroke-width="7" stroke-linecap="round"/>
+    <rect x="426" y="14" width="45" height="12" rx="6" fill="#8A2BE2">
+      <animate attributeName="width" values="0;45" dur="0.8s" fill="freeze" begin="0.4s"/>
+      <animate attributeName="x" values="471;426" dur="0.8s" fill="freeze" begin="0.4s"/>
+    </rect>
+    <text class="code" x="478" y="40">10–15</text>
+    <text class="val" x="742" y="24" fill="#1F232E">7.02 Tk/kg</text>
+    <text class="val" x="866" y="24" fill="#1F232E">0.129</text>
+  </g>
+
+  <!-- SodaF -->
+  <g transform="translate(0,192)">
+    <rect class="rowbg" x="16" width="968" height="40" rx="10"/>
+    <text class="name" x="28" y="17">Soda Feldspar</text>
+    <text class="code" x="28" y="32">SodaF</text>
+    <path d="M222 26 c-3 -9 3 -14 8 -14 c6 0 8 6 7 12 c-1 4 -4 5 -7.5 8 c-3.5-3 -6.5-4 -7.5-6 z" fill="none" stroke="#DB2777" stroke-width="1.6" stroke-linejoin="round">
+      <animateTransform attributeName="transform" type="scale" values="1 1;1 .93;1 1" dur="2.2s" repeatCount="indefinite" additive="sum"/>
+    </path>
+    <text class="role" x="244" y="24">flux</text>
+    <line x1="336" y1="20" x2="726" y2="20" stroke="#E7EAEF" stroke-width="7" stroke-linecap="round"/>
+    <rect x="666" y="14" width="60" height="12" rx="6" fill="#FE428E">
+      <animate attributeName="width" values="0;60" dur="0.8s" fill="freeze" begin="0.55s"/>
+      <animate attributeName="x" values="726;666" dur="0.8s" fill="freeze" begin="0.55s"/>
+    </rect>
+    <text class="code" x="666" y="40">37–43</text>
+    <text class="val" x="742" y="24" fill="#1F232E">8.89 Tk/kg</text>
+    <text class="val" x="866" y="24" fill="#1F232E">0.053</text>
+  </g>
+
+  <!-- PotashF -->
+  <g transform="translate(0,238)">
+    <rect class="rowbg" x="16" width="968" height="40" rx="10"/>
+    <text class="name" x="28" y="17">Potash Feldspar</text>
+    <text class="code" x="28" y="32">PotashF</text>
+    <path d="M222 26 c-3 -9 3 -14 8 -14 c6 0 8 6 7 12 c-1 4 -4 5 -7.5 8 c-3.5-3 -6.5-4 -7.5-6 z" fill="none" stroke="#DB2777" stroke-width="1.6" stroke-linejoin="round">
+      <animateTransform attributeName="transform" type="scale" values="1 1;1 .93;1 1" dur="2.6s" repeatCount="indefinite" additive="sum"/>
+    </path>
+    <text class="role" x="244" y="24">flux</text>
+    <line x1="336" y1="20" x2="726" y2="20" stroke="#E7EAEF" stroke-width="7" stroke-linecap="round"/>
+    <rect x="470" y="14" width="62" height="12" rx="6" fill="#FE428E">
+      <animate attributeName="width" values="0;62" dur="0.8s" fill="freeze" begin="0.7s"/>
+      <animate attributeName="x" values="532;470" dur="0.8s" fill="freeze" begin="0.7s"/>
+    </rect>
+    <text class="code" x="536" y="40">15–22</text>
+    <text class="val" x="742" y="24" fill="#1F232E">6.24 Tk/kg</text>
+    <text class="val" x="866" y="24" fill="#1F232E">0.029</text>
+  </g>
+
+  <!-- Crushing — zero-cost waste -->
+  <g transform="translate(0,284)">
+    <rect class="rowbg" x="16" width="968" height="40" rx="10" fill="#ECFDF5" stroke="#16A34A">
+      <animate attributeName="fill" values="#F2FCF7;#E6FBF0;#F2FCF7" dur="3.2s" repeatCount="indefinite"/>
+    </rect>
+    <text class="name" x="28" y="17">Crushed Fired Tile</text>
+    <text class="code" x="28" y="32">Crushing</text>
+    <circle cx="219" cy="15" r="2.6" fill="#16A34A"/>
+    <circle cx="227" cy="19" r="2.6" fill="#16A34A" opacity=".7"/>
+    <circle cx="219" cy="23" r="2.6" fill="#16A34A" opacity=".45"/>
+    <text class="role" x="244" y="24">filler / grog</text>
+    <line x1="336" y1="20" x2="726" y2="20" stroke="#E7EAEF" stroke-width="7" stroke-linecap="round"/>
+    <rect x="355" y="14" width="13" height="12" rx="6" fill="#16A34A">
+      <animate attributeName="width" values="0;13" dur="0.8s" fill="freeze" begin="0.85s"/>
+      <animate attributeName="x" values="368;355" dur="0.8s" fill="freeze" begin="0.85s"/>
+    </rect>
+    <text class="code" x="372" y="40">2–3.5</text>
+    <text class="val" x="742" y="24" fill="#166534">0 — waste stream</text>
+    <text class="val" x="866" y="24" fill="#1F232E">0.587</text>
+  </g>
+
+  <!-- ETP — zero-cost waste -->
+  <g transform="translate(0,330)">
+    <rect class="rowbg" x="16" width="968" height="40" rx="10" fill="#ECFDF5" stroke="#16A34A">
+      <animate attributeName="fill" values="#F2FCF7;#E6FBF0;#F2FCF7" dur="3.2s" begin="-1.6s" repeatCount="indefinite"/>
+    </rect>
+    <text class="name" x="28" y="17">ETP Sludge</text>
+    <text class="code" x="28" y="32">ETP</text>
+    <path d="M222 12 c-3 6 -6 9 -6 12.5 c0 3.4 2.6 5.5 6 5.5 c3.4 0 6-2.1 6-5.5 c0-3.5 -3-6.5 -6-12.5 z" fill="none" stroke="#16A34A" stroke-width="1.6"/>
+    <text class="role" x="244" y="24">secondary flux</text>
+    <line x1="336" y1="20" x2="726" y2="20" stroke="#E7EAEF" stroke-width="7" stroke-linecap="round"/>
+    <rect x="355" y="14" width="10" height="12" rx="6" fill="#16A34A">
+      <animate attributeName="width" values="0;10" dur="0.8s" fill="freeze" begin="1s"/>
+      <animate attributeName="x" values="365;355" dur="0.8s" fill="freeze" begin="1s"/>
+    </rect>
+    <text class="code" x="369" y="40">2–3.1</text>
+    <text class="val" x="742" y="24" fill="#166534">0 — waste stream</text>
+    <text class="val" x="866" y="24" fill="#1F232E">0.242</text>
+  </g>
+
+  <!-- NaSil -->
+  <g transform="translate(0,376)">
+    <rect class="rowbg" x="16" width="968" height="40" rx="10"/>
+    <text class="name" x="28" y="17">Sodium Silicate</text>
+    <text class="code" x="28" y="32">NaSil</text>
+    <path d="M222 12 c-2 5 -5 8 -5 11 c0 3 2 4.6 5 4.6 c3 0 5-1.6 5-4.6 c0-3 -3-6 -5-11 z M224 34 a2 2 0 1 0 .1 0 z" fill="none" stroke="#0891B2" stroke-width="1.6"/>
+    <text class="role" x="244" y="24">deflocculant</text>
+    <line x1="336" y1="20" x2="726" y2="20" stroke="#E7EAEF" stroke-width="7" stroke-linecap="round"/>
+    <rect x="341" y="14" width="9" height="12" rx="4.5" fill="#0891B2">
+      <animate attributeName="width" values="0;9" dur="0.8s" fill="freeze" begin="1.15s"/>
+      <animate attributeName="x" values="350;341" dur="0.8s" fill="freeze" begin="1.15s"/>
+    </rect>
+    <text class="code" x="354" y="40">0.5–1.5</text>
+    <text class="val" x="742" y="24" fill="#1F232E">23.37 Tk/kg</text>
+    <text class="val" x="866" y="24" fill="#1F232E">0.433</text>
+  </g>
+
+  <!-- footer -->
+  <text class="role" x="500" y="446" text-anchor="middle">zero-cost waste streams in green — functional raw materials · Akij Ceramics Ltd., Bangladesh</text>
+</svg>

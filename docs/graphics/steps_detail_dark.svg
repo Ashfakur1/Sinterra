@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 425" width="1000" height="425" role="img" aria-label="What happens at each step of the pipeline">
+  <defs>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8A2BE2"/>
+      <stop offset="1" stop-color="#FE428E"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .card { fill:#F6F8FA; stroke:#D0D7DE; stroke-width:1.4; }
+    .ttl  { font-family:'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif;
+            font-size:13.5px; font-weight:800; fill:#F0F6FC; }
+    .l1   { font-family:'Segoe UI',-apple-system,Arial,sans-serif;
+            font-size:10px; fill:#8B949E; }
+    .l2   { font-family:'Segoe UI',-apple-system,Arial,sans-serif;
+            font-size:10px; fill:#8B949E; }
+    .l3   { font-family:'Segoe UI',-apple-system,Arial,sans-serif;
+            font-size:10px; font-weight:700; fill:#A78BFA; }
+    .iconbg { fill:url(#acc); fill-opacity:.14; stroke:url(#acc); stroke-opacity:.45; stroke-width:1.2; }
+    .glyph { stroke:#8A2BE2; stroke-width:2; fill:none; stroke-linecap:round; stroke-linejoin:round; }
+  </style>
+
+  <!-- ══ 1 · operating window ══ -->
+  <g transform="translate(25,28)">
+    <rect class="card" width="313" height="155" rx="14"/>
+    <rect class="iconbg" x="14" y="14" width="34" height="34" rx="8">
+      <animate attributeName="fill-opacity" values=".14;.38;.14" dur="6s" begin="0s" repeatCount="indefinite"/>
+    </rect>
+    <g class="glyph" transform="translate(31,31)">
+      <rect x="-8" y="-3" width="16" height="12" rx="2.5"/>
+      <path d="M-4.5 -3 v-3.5 a4.5 4.5 0 0 1 9 0 V -3"/>
+      <circle cx="0" cy="3" r="1.6" fill="#8A2BE2" stroke="none"/>
+    </g>
+    <text class="ttl" x="58" y="27">Controlled operating window</text>
+    <text class="l1" x="20" y="66">wet mill 30 min · press 100 bar</text>
+    <text class="l2" x="20" y="84">dry 160–200 °C · fire 1210 °C / 90 min</text>
+    <text class="l3" x="20" y="106">composition is the only variable</text>
+  </g>
+
+  <!-- ══ 2 · surrogate ══ -->
+  <g transform="translate(353,28)">
+    <rect class="card" width="313" height="155" rx="14"/>
+    <rect class="iconbg" x="14" y="14" width="34" height="34" rx="8">
+      <animate attributeName="fill-opacity" values=".14;.38;.14" dur="6s" begin="1s" repeatCount="indefinite"/>
+    </rect>
+    <g class="glyph" transform="translate(31,31)">
+      <path d="M-11 0 Q-5.5 -10 0 0 T 11 0">
+        <animate attributeName="d" values="M-11 0 Q-5.5 -10 0 0 T 11 0; M-11 0 Q-5.5 10 0 0 T 11 0; M-11 0 Q-5.5 -10 0 0 T 11 0" dur="3s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <text class="ttl" x="58" y="27">Domain-knowledge surrogate</text>
+    <text class="l1" x="20" y="66">sign-constrained Ridge + interaction terms</text>
+    <text class="l2" x="20" y="84">48 lab batches → +200 synthetic</text>
+    <text class="l3" x="20" y="106">MWU: indistinguishable (p=.66 / .12)</text>
+  </g>
+
+  <!-- ══ 3 · forward model ══ -->
+  <g transform="translate(681,28)">
+    <rect class="card" width="313" height="155" rx="14"/>
+    <rect class="iconbg" x="14" y="14" width="34" height="34" rx="8">
+      <animate attributeName="fill-opacity" values=".14;.38;.14" dur="6s" begin="2s" repeatCount="indefinite"/>
+    </rect>
+    <g class="glyph" transform="translate(31,31)">
+      <path d="M0 -7 L-7 3 M0 -7 L7 3 M-7 3 L-10.5 11 M-7 3 L-3.5 11 M7 3 L3.5 11 M7 3 L10.5 11"/>
+      <circle cx="0" cy="-7" r="2.3" fill="#8A2BE2" stroke="none"/>
+      <circle cx="-7" cy="3" r="2.3" fill="#FE428E" stroke="none"/>
+      <circle cx="7" cy="3" r="2.3" fill="#FE428E" stroke="none"/>
+    </g>
+    <text class="ttl" x="58" y="27">Forward model</text>
+    <text class="l1" x="20" y="66">7 candidates screened</text>
+    <text class="l2" x="20" y="84">leakage-free nested LOO-CV (n=48)</text>
+    <text class="l3" x="20" y="106">→ Random Forest · 300 trees/target</text>
+  </g>
+
+  <!-- ══ 4 · inverse strategies ══ -->
+  <g transform="translate(179,203)">
+    <rect class="card" width="313" height="155" rx="14"/>
+    <rect class="iconbg" x="14" y="14" width="34" height="34" rx="8">
+      <animate attributeName="fill-opacity" values=".14;.38;.14" dur="6s" begin="3s" repeatCount="indefinite"/>
+    </rect>
+    <g class="glyph" transform="translate(31,31)">
+      <circle r="10"/>
+      <circle r="6"/>
+      <circle r="1.8" fill="#FE428E" stroke="none">
+        <animate attributeName="r" values="1.8;3;1.8" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <text class="ttl" x="58" y="27">Inverse strategies</text>
+    <text class="l1" x="20" y="66">simplex constraint enforced</text>
+    <text class="l2" x="20" y="84">trust-region + property-sanity guardrails</text>
+    <text class="l3" x="20" y="106">guards against extrapolation</text>
+  </g>
+
+  <!-- ══ 5 · validation ══ -->
+  <g transform="translate(507,203)">
+    <rect class="card" width="313" height="155" rx="14"/>
+    <rect class="iconbg" x="14" y="14" width="34" height="34" rx="8">
+      <animate attributeName="fill-opacity" values=".14;.38;.14" dur="6s" begin="4s" repeatCount="indefinite"/>
+    </rect>
+    <g class="glyph" transform="translate(31,31)">
+      <path d="M0 -10.5 L9 -5 L9 5 L0 10.5 L-9 5 L-9 -5 Z"/>
+      <path d="M-4.5 0 L-1.5 3.5 L5 -3.5"/>
+    </g>
+    <text class="ttl" x="58" y="27">Experimental validation</text>
+    <text class="l1" x="20" y="66">6 targets × 3 strategies → 18 fired</text>
+    <text class="l2" x="20" y="84">MOR: 3-pt bending · WA: Archimedes</text>
+    <text class="l3" x="20" y="106">shrinkage: dimensional gauging</text>
+  </g>
+</svg>
