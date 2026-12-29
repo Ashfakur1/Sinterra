@@ -30,31 +30,6 @@
 ![fabricated](https://img.shields.io/badge/%F0%9F%8F%AD%20Recipes%20fabricated-18-E17055?style=for-the-badge)
 
 
-## 🎬 See the framework in action
-
-<table>
-  <tr>
-    <td width="50%">
-      <p align="center"><img src="docs/graphics/parity_animated.gif" alt="Animated parity plots"/></p>
-      <p align="center"><sub><b>Out-of-fold parity —</b> 88 predictions rain into three parity panels, the regression line draws itself and the LOO-skill badges fade in. Colour = |error|.</sub></p>
-    </td>
-    <td width="50%">
-      <p align="center"><img src="docs/graphics/correlation_flip.gif" alt="Correlation heatmap morphing"/></p>
-      <p align="center"><sub><b>The sign-flip, animated —</b> the correlation heatmap morphs from the full dataset (n=248) to the 48 lab batches only, pulsing on the AG98 / PotashF sign reversals that compositional closure causes.</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <p align="center"><img src="docs/graphics/composition_space.gif" alt="Rotating 3D composition space"/></p>
-      <p align="center"><sub><b>The training space, rotating —</b> 48 real lab batches (pink) embedded in the 200-composition synthetic cloud (violet), on the two most important raw materials vs MOR.</sub></p>
-    </td>
-    <td width="50%">
-      <p align="center"><img src="docs/graphics/importance_race.gif" alt="Feature importance race"/></p>
-      <p align="center"><sub><b>Which raw materials matter? —</b> the Random Forest's feature importances race to their final standings; AG98 and AG23 dominate.</sub></p>
-    </td>
-  </tr>
-</table>
-
 ## 🔍 The idea
 
 <picture>
@@ -62,7 +37,7 @@
   <img src="docs/graphics/idea_concept_light.svg" width="100%" alt="The idea: forward direction is solved, the inverse direction is this work, and cost &amp; CO2 break the tie among admissible recipes">
 </picture>
 
-## ⚙️ The pipeline, end to end
+## ⚙️ The pipeline
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/graphics/pipeline_flow_dark.svg">
@@ -76,10 +51,10 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/graphics/process_window_dark.svg">
-  <img src="docs/graphics/process_window_light.svg" width="100%" alt="Fig. 2 — the experimental window: wet milling, pressing, drying and firing, all held constant so composition is the only variable">
+  <img src="docs/graphics/process_window_light.svg" width="100%" alt="the experimental window: wet milling, pressing, drying and firing, all held constant so composition is the only variable">
 </picture>
 
-<p align="center"><sub><b>Fig. 2 —</b> The experimental window: milling → pressing → drying → firing, all held constant to isolate composition.</sub></p>
+<p align="center"><sub>The experimental window: milling → pressing → drying → firing, all held constant to isolate composition.</sub></p>
 
 ## 🎯 Three inverse strategies
 
@@ -124,7 +99,7 @@
 
 <p align="center"><sub><b>Validation targets &amp; errors —</b> 6 targets × 3 strategies → <b>18 recipes fabricated &amp; fired</b>. Absolute errors: MOR 0.120–3.878 MPa, WA 0.013–0.328 pp, shrinkage 0.000–0.908 pp (bar = worst case, diamond = best case, own scale per property). 17/18 MOR errors within the ~4.7 % benchmark from other ML-guided inverse-design studies. Cost fell in <b>10/12</b> optimised batches (−0.02 % to −1.84 %); CO₂ fell in <b>6/12</b> (down to −5.69 %).</sub></p>
 
-## 🖼️ Figures
+## 🎬 See the framework in action
 
 <table>
   <tr>
@@ -136,8 +111,8 @@
     </td>
   </tr>
   <tr>
-    <td align="center"><sub><b>Fig. 3 —</b> Synthetic (n=200) vs experimental (n=48) distributions — the points settle in, group means draw and the Mann-Whitney U p-values fade up: both sources are statistically indistinguishable.</sub></td>
-    <td align="center"><sub><b>Fig. 4 —</b> Parity plots, production Random Forest, leakage-free out-of-fold predictions on the pooled hold-out set (40 synthetic + 48 experimental = 88 points).</sub></td>
+    <td align="center"><sub>Synthetic (n=200) vs experimental (n=48) distributions — the points settle in, group means draw and the Mann-Whitney U p-values fade up: both sources are statistically indistinguishable.</sub></td>
+    <td align="center"><sub>Parity plots, production Random Forest, leakage-free out-of-fold predictions on the pooled hold-out set (40 synthetic + 48 experimental = 88 points).</sub></td>
   </tr>
   <tr>
     <td width="50%">
@@ -148,20 +123,20 @@
     </td>
   </tr>
   <tr>
-    <td align="center"><sub><b>Fig. 5 —</b> RF feature importances — AG98 (0.288) and AG23 (0.217) dominate.</sub></td>
+    <td align="center"><sub>RF feature importances — AG98 (0.288) and AG23 (0.217) dominate.</sub></td>
     <td align="center"><sub><b>The training space —</b> 48 lab batches (pink) inside the 200-composition synthetic cloud (violet), on the two most important raw materials vs MOR.</sub></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><img src="docs/graphics/correlation_flip.gif" alt="Correlation heatmaps morphing from full dataset to experimental only" width="70%"/></td>
   </tr>
   <tr>
-    <td colspan="2" align="center"><sub><b>Figs. 6 &amp; 7 —</b> Pearson correlations, full dataset (AG23 strongest single predictor, r=+0.68 MOR) morphing into the experimental-only view — potash feldspar &amp; AG98 sign reversals (closure/collinearity analysis in the paper).</sub></td>
+    <td colspan="2" align="center"><sub>Pearson correlations, full dataset (AG23 strongest single predictor, r=+0.68 MOR) morphing into the experimental-only view — potash feldspar &amp; AG98 sign reversals (closure/collinearity analysis in the paper).</sub></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><img src="docs/graphics/pdp_morph.gif" alt="Partial dependence curves, synthetic to experimental marginalisation morph" width="85%"/></td>
   </tr>
   <tr>
-    <td colspan="2" align="center"><sub><b>Figs. 8 &amp; 9 —</b> Partial dependence of the production RF (each target min–max normalised): the curves first draw themselves marginalised over the synthetic compositions, then morph into the 48-batch experimental marginalisation — the step-like AG22 and crushed-tile responses persist.</sub></td>
+    <td colspan="2" align="center"><sub>Partial dependence of the production RF (each target min–max normalised): the curves first draw themselves marginalised over the synthetic compositions, then morph into the 48-batch experimental marginalisation — the step-like AG22 and crushed-tile responses persist.</sub></td>
   </tr>
 </table>
 
@@ -193,7 +168,7 @@ streamlit run streamlit_app.py   # decision-support web app
 ```
 
 <details>
-<summary><b>🗂️ Data & model files (where each result lives)</b></summary>
+<summary><b>🗂️ Data & model files</b></summary>
 <br>
 
 | File | What it is |
